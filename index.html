@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Aditya Currency Converter</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="https://i.ibb.co/hRgFyT7W/logo.png" type="image/png" />
+</head>
+<body>
+
+  <!-- Header / Hero Section -->
+  <header class="hero">
+    <div class="container">
+      <img src="https://i.ibb.co/hRgFyT7W/logo.png" alt="Aditya Logo" class="logo" />
+      <h1>Aditya Currency Converter</h1>
+      <p>Real-Time Currency Conversion for Your Business and Travel</p>
+      <div class="converter-box">
+        <select id="fromCurrency">
+          <option value="USD">USD</option>
+          <option value="EUR">EUR</option>
+          <!-- Add more -->
+        </select>
+        <input type="number" id="amount" placeholder="Amount" />
+        <select id="toCurrency">
+          <option value="INR">INR</option>
+          <option value="GBP">GBP</option>
+          <!-- Add more -->
+        </select>
+        <button onclick="convertCurrency()">Convert</button>
+        <div id="result">Converted amount will appear here</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Section 2: Why Choose Us -->
+  <section class="features">
+    <div class="container">
+      <h2>Why Choose Aditya Converter?</h2>
+      <ul>
+        <li>?? Live Exchange Rates from Trusted Financial Sources</li>
+        <li>?? Easy Website Integration with Just a Snippet</li>
+        <li>?? Fully Customizable Widget for Seamless Branding</li>
+        <li>?? Works Flawlessly on All Devices</li>
+        <li>?? Supports 100+ Currencies, Including Crypto</li>
+        <li>? Lightning-Fast and No Redirects</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Section 3: Mobile App Promotion -->
+  <section class="app-promo">
+    <div class="container">
+      <h2>Take the Power of Conversion Anywhere</h2>
+      <p>Download our mobile app for instant conversion on the go.</p>
+      <img src="https://via.placeholder.com/250x500" alt="App Screenshot" />
+      <a href="#" class="download-btn">Download Now</a>
+    </div>
+  </section>
+
+  <!-- Section 4: Live Rates / Charts -->
+  <section class="live-rates">
+    <div class="container">
+      <h2>Live Currency Exchange Rates</h2>
+      <p>Updated every few seconds to reflect the market.</p>
+      <div class="rate-table">
+        <!-- Dynamic content will be populated here -->
+        <table>
+          <thead>
+            <tr>
+              <th>Currency</th>
+              <th>Rate</th>
+            </tr>
+          </thead>
+          <tbody id="rates">
+            <tr>
+              <td>USD to INR</td>
+              <td>82.91</td>
+            </tr>
+            <tr>
+              <td>EUR to USD</td>
+              <td>1.09</td>
+            </tr>
+            <!-- Add more rows dynamically -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 Aditya Currency Converter. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Support</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Optional JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>

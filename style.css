@@ -1,0 +1,147 @@
+/* Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+/* Container */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Header */
+.hero {
+  background-color: #073b4c;
+  color: #fff;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.logo {
+  width: 80px;
+  margin-bottom: 20px;
+}
+
+.converter-box {
+  margin-top: 20px;
+}
+
+.converter-box select,
+.converter-box input {
+  padding: 10px;
+  margin: 5px;
+  font-size: 1rem;
+}
+
+.converter-box button {
+  padding: 10px 20px;
+  background: #06d6a0;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+}
+
+#result {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+/* Features */
+.features {
+  background: #ffffff;
+  padding: 40px 20px;
+}
+
+.features ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.features li {
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+}
+
+/* App Promo */
+.app-promo {
+  background: #ffd166;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.download-btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #ef476f;
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+/* Live Rates */
+.live-rates {
+  padding: 40px 20px;
+  background: #e0f7fa;
+}
+
+.rate-table {
+  margin-top: 20px;
+  overflow-x: auto;
+}
+
+.rate-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.rate-table th,
+.rate-table td {
+  padding: 10px;
+  border: 1px solid #ccc;
+  text-align: left;
+}
+
+/* Footer */
+.site-footer {
+  background: #073b4c;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+}
+
+.footer-links a {
+  color: #fff;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .converter-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .rate-table table,
+  .rate-table th,
+  .rate-table td {
+    font-size: 14px;
+  }
+}
